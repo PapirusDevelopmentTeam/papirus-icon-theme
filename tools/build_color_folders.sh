@@ -67,6 +67,7 @@ COLORS=(
 	[paleorange]="#eeca8f #c89e6b #917359 #e4e4e4"
 	[pink]="      #f06292 #ec407a #542233 #e4e4e4"
 	[red]="       #e25252 #bf4b4b #4f1d1d #e4e4e4"
+	[sand]="      #f9c470 #e0a84f #55524c #e4e4e4"
 	[teal]="      #16a085 #12806a #08382e #e4e4e4"
 	[violet]="    #7e57c2 #5d399b #2c1e44 #e4e4e4"
 	[white]="     #e4e4e4 #cccccc #4f4f4f #ffffff"
